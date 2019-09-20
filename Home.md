@@ -1,1 +1,5 @@
-Welcome to the SOEN341_Project wiki!
+# List of Meetings
+* [[Meeting 1]] - 2019/09/10
+* [[Meeting 2]] - 2019/09/12
+* [[Meeting 3]] - 2019/09/17
+* [[Meeting w/ TA 1]] - 2019/09/19
