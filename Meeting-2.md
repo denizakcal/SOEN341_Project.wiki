@@ -4,8 +4,7 @@
 Date: 2019/09/12
 
 Members present: Annie, Dennis, Kennan, Eway
-
-## Meeting Goals
+## Meeting Objectives
 * To confirm the formation of the team and acquire a 5th member.
 * Discuss project basics: programming language, personal experience level
 * Idea generation
