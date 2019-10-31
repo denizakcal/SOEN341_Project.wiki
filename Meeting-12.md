@@ -1,7 +1,7 @@
 # Meeting 12
 
 ## Details
-Date: 2019/##/##
+Date: 2019/10/29
 
 Duration: 2h
 
